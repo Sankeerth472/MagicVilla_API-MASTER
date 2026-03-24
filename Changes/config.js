@@ -1,4 +1,4 @@
-// Configuration file for MagicVilla_API
+// Configuration file for MagicVilla_API application. It contains settings for the application, database, and JWT authentication.
 
 const config = {
     app: {
